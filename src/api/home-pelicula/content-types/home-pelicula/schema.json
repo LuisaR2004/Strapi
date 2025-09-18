@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_peliculas",
+  "info": {
+    "singularName": "home-pelicula",
+    "pluralName": "home-peliculas",
+    "displayName": "Pagina peliculas"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imagenperfil": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "notificaciones": {
+      "type": "integer",
+      "required": true
+    },
+    "fila": {
+      "type": "boolean",
+      "required": true
+    }
+  }
+}
